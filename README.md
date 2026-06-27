@@ -7,8 +7,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/jayant-chand/https-github.com-jayant-chand-logic-building-/tree/master/0035-search-insert-position) |
+| [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/jayant-chand/https-github.com-jayant-chand-logic-building-/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/jayant-chand/https-github.com-jayant-chand-logic-building-/tree/master/0035-search-insert-position) |
+## Hash Table
+|  |
+| ------- |
+| [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/jayant-chand/https-github.com-jayant-chand-logic-building-/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
+## Enumeration
+|  |
+| ------- |
+| [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/jayant-chand/https-github.com-jayant-chand-logic-building-/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 <!---LeetCode Topics End-->
